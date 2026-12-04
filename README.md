@@ -2,9 +2,9 @@
 
 |Puzzle|Solutions|Input|Sample Input|Stars|
 |:---:|:---:|:---:|:---:|:---:|
-| <nobr> [Day 1: DustyShed ](https://adventofcode.com/2026/day/1) </nobr> | <nobr> [link](/2026/1/main.cpp) </nobr> | </nobr> [Link](/2026/1/input.txt) </nobr> | </nobr> [Link](/2026/1/input_example.txt) </nobr> | </nobr> ⭐⭐</nobr> | 
+| <nobr> [Day 1: Dusty Shed ](https://adventofcode.com/2026/day/1) </nobr> | <nobr> [link](/2026/1/main.cpp) </nobr> | </nobr> [Link](/2026/1/input.txt) </nobr> | </nobr> [Link](/2026/1/input_example.txt) </nobr> | </nobr> ⭐⭐</nobr> | 
 | <nobr> [Day 2: ](https://adventofcode.com/2026/day/2) </nobr> | <nobr> [link](/2026/2/main.cpp) </nobr> | </nobr> [Link](/2026/2/input.txt) </nobr> | </nobr> [Link](/2026/2/input_example.txt) </nobr> | </nobr> </nobr> | 
-| <nobr> [Day 3: ](https://adventofcode.com/2026/day/3) </nobr> | <nobr> [link](/2026/3/main.cpp) </nobr> | </nobr> [Link](/2026/3/input.txt) </nobr> | </nobr> [Link](/2026/3/input_example.txt) </nobr> | </nobr> </nobr> | 
+| <nobr> [Day 3: Foggy Forset ](https://adventofcode.com/2026/day/3) </nobr> | <nobr> [link](/2026/3/main.cpp) </nobr> | </nobr> [Link](/2026/3/input.txt) </nobr> | </nobr> [Link](/2026/3/input_example.txt) </nobr> | </nobr>⭐</nobr> | 
 | <nobr> [Day 4: ](https://adventofcode.com/2026/day/4) </nobr> | <nobr> [link](/2026/4/main.cpp) </nobr> | </nobr> [Link](/2026/4/input.txt) </nobr> | </nobr> [Link](/2026/4/input_example.txt) </nobr> | </nobr> </nobr> |
 | <nobr> [Day 5: ](https://adventofcode.com/2026/day/5) </nobr> | <nobr> [link](/2026/5/main.cpp) </nobr> | </nobr> [Link](/2026/5/input.txt) </nobr> | </nobr> [Link](/2026/5/input_example.txt) </nobr> | </nobr> </nobr> |
 | <nobr> [Day 6: ](https://adventofcode.com/2026/day/6) </nobr> | <nobr> [link](/2026/6/main.cpp) </nobr> | </nobr> [Link](/2026/6/input.txt) </nobr> | </nobr> [Link](/2026/6/input_example.txt) </nobr> | </nobr> </nobr> 
